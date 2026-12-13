@@ -75,3 +75,7 @@ TeacherHelp/obj
 
 Utilities/bin
 Utilities/obj
+
+*.suo
+*.exe
+*.dll
