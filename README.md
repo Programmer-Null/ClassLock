@@ -18,7 +18,7 @@
 - 开发语言：C# (.NET Framework 4.8)
 - UI 框架：Windows Forms (WinForms) + GDI+ 自绘
 - 通信协议：UDP 广播
-- 开发环境：兼容 Visual Studio 2013 及以上版本
+- 开发环境：兼容 Visual Studio 2022 及以上版本
 
 ## 快速开始
 
